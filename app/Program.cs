@@ -97,9 +97,6 @@
                 }
             }
         }
-
-
-
         public record DistanceModel(int From, int To, float Weight);
     }
 }

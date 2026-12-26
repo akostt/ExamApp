@@ -9,7 +9,7 @@
                 var readedString = Console.ReadLine();
                 if (string.IsNullOrEmpty(readedString))
                     return (true, 0);
-                if(readedString == "Q")
+                if(readedString.ToLower() == "q")
                     Environment.Exit(0);
                 if (!int.TryParse(readedString, out var value))
                 {
